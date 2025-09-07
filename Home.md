@@ -50,3 +50,6 @@ The game code is even simpler: the character must simply reference the attachmen
 		CarriedWeapon = null;
 	}
 ```
+
+
+[Video example](https://github.com/StefanoP85/ZDoom-MD3-Tag-support/tree/main/Wiki/Example.mp4)
